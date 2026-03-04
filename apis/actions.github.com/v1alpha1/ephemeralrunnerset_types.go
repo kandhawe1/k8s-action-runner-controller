@@ -39,8 +39,9 @@ type EphemeralRunnerSetStatus struct {
 	// +optional
 	RunningEphemeralRunners int `json:"runningEphemeralRunners"`
 	// +optional
-	FailedEphemeralRunners int                     `json:"failedEphemeralRunners"`
-	Phase                  EphemeralRunnerSetPhase `json:"phase"`
+	FailedEphemeralRunners int `json:"failedEphemeralRunners"`
+	// +optional
+	Phase EphemeralRunnerSetPhase `json:"phase"`
 }
 
 // EphemeralRunnerSetPhase is the phase of the ephemeral runner set resource

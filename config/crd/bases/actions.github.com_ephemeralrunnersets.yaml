@@ -8242,7 +8242,6 @@ spec:
                   type: integer
               required:
                 - currentReplicas
-                - phase
               type: object
           type: object
       served: true
